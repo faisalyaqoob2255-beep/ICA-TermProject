@@ -5,6 +5,7 @@
 
 **Course:** Introduction to Computer Applications  
 **Institution:** Institute of Business Administration (IBA), Karachi  
+**Team ID:** 101446-5
 **Dataset:** Pakistan Bureau of Statistics – Labour Force Survey 2024–25
 
 ### About the Project
@@ -36,20 +37,6 @@ To what extent do gender and regional differences influence the financial return
 - Seaborn
 - Jupyter Notebook
 
-### Repository Structure
-
-```text
-TeamMarkhor-ICA/
-├── data/
-├── graphs/
-├── notebooks/
-│   └── work.ipynb
-├── poster/
-├── README.md
-├── requirements.txt
-└── .gitignore
-```
-
 ### Methodology
 
 1. Data collection from PBS.
@@ -71,5 +58,5 @@ Labour Force Survey 2024–25.
 
 ### Project Status
 
-Research and data analysis in progress.
+completed
 
